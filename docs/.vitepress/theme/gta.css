@@ -1,0 +1,231 @@
+/* OpenGTA theme, inspired by GTA 1's box cover (DMA Design / BMG, 1997): a fish-eye view up between
+   blue glass skyscrapers into a pale sky, the "Grand Theft Auto" logo in yellow-to-orange letters with a
+   heavy black outline and a red-orange flame, white stars, a yellow cab in the street below.
+   - glass and steel: navy #0a1730, steel #17305a, glass #2f62a0, sky #9fd0f0, haze #e6f3fb;
+   - the logo: yellow #ffd400, amber #ffae00, orange #ff7a00, outline #0b0b0b;
+   - the flame: red #e0241b to orange #ff7a00; stars #ffffff; the cab #ffc400.
+   Light mode is the sky with navy text and blue links; dark mode is the glass at night with the logo's
+   yellow as the accent. */
+
+:root {
+  --gta-navy: #0a1730;
+  --gta-steel: #17305a;
+  --gta-glass: #2f62a0;
+  --gta-sky: #9fd0f0;
+  --gta-haze: #e6f3fb;
+  --gta-yellow: #ffd400;
+  --gta-amber: #ffae00;
+  --gta-orange: #ff7a00;
+  --gta-red: #e0241b;
+  --gta-outline: #0b0b0b;
+  --gta-star: #ffffff;
+  --gta-cab: #ffc400;
+  /* The logo's letters, top to bottom. */
+  --gta-logo-gradient: linear-gradient(180deg, #fff27a 0%, var(--gta-yellow) 28%, var(--gta-amber) 62%, var(--gta-orange) 100%);
+  /* The flame behind "Theft". */
+  --gta-flame: linear-gradient(90deg, var(--gta-red), var(--gta-orange) 45%, var(--gta-yellow) 80%, rgba(255, 212, 0, 0));
+  /* Looking up between the towers. */
+  --gta-towers: linear-gradient(180deg, var(--gta-haze) 0%, var(--gta-sky) 35%, var(--gta-glass) 75%, var(--gta-steel) 100%);
+
+  --vp-c-brand-1: #1d56a0;
+  --vp-c-brand-2: #2a68b8;
+  --vp-c-brand-3: #2f62a0;
+  --vp-c-brand-soft: rgba(47, 98, 160, 0.14);
+
+  --vp-c-bg: #f6fbfe;
+  --vp-c-bg-alt: #eaf4fb;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #e2eff8;
+  --vp-c-divider: #c9dcec;
+  --vp-c-gutter: #c9dcec;
+  --vp-c-text-1: #0e1c33;
+  --vp-c-text-2: #3d5170;
+
+  --vp-c-tip-1: #1d56a0;
+  --vp-c-tip-2: #2a68b8;
+  --vp-c-tip-3: #2f62a0;
+  --vp-c-tip-soft: rgba(47, 98, 160, 0.12);
+  --vp-c-warning-1: #9a5a00;
+  --vp-c-warning-2: #b86b00;
+  --vp-c-warning-3: #ffae00;
+  --vp-c-warning-soft: rgba(255, 174, 0, 0.16);
+  --vp-c-danger-1: #b81d16;
+  --vp-c-danger-2: #d0231b;
+  --vp-c-danger-3: #e0241b;
+  --vp-c-danger-soft: rgba(224, 36, 27, 0.1);
+
+  /* Buttons: the logo's letters with its black outline. */
+  --vp-button-brand-bg: var(--gta-yellow);
+  --vp-button-brand-hover-bg: #ffe14a;
+  --vp-button-brand-active-bg: var(--gta-amber);
+  --vp-button-brand-border: var(--gta-outline);
+  --vp-button-brand-text: var(--gta-outline);
+  --vp-button-brand-hover-text: var(--gta-outline);
+  --vp-button-brand-active-text: var(--gta-outline);
+  --vp-button-alt-bg: #dceaf6;
+  --vp-button-alt-hover-bg: #cde0f1;
+  --vp-button-alt-text: #0e1c33;
+  --vp-button-alt-hover-text: #0a1730;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: var(--gta-logo-gradient);
+  --vp-home-hero-image-background-image: radial-gradient(circle at 50% 40%, rgba(159, 208, 240, 0.9), rgba(47, 98, 160, 0.45) 45%, rgba(10, 23, 48, 0.25) 75%);
+  --vp-home-hero-image-filter: blur(56px);
+
+  --vp-c-default-soft: rgba(23, 48, 90, 0.08);
+}
+
+.dark {
+  --vp-c-brand-1: var(--gta-yellow);
+  --vp-c-brand-2: #ffe14a;
+  --vp-c-brand-3: var(--gta-amber);
+  --vp-c-brand-soft: rgba(255, 212, 0, 0.14);
+
+  /* The glass towers at night. */
+  --vp-c-bg: #08132a;
+  --vp-c-bg-alt: #050d1f;
+  --vp-c-bg-elv: #0e1f3d;
+  --vp-c-bg-soft: #102446;
+  --vp-c-divider: #1f3a63;
+  --vp-c-gutter: #040a18;
+  --vp-c-text-1: #e9f2fb;
+  --vp-c-text-2: #a9bfd9;
+
+  --vp-c-tip-1: var(--gta-sky);
+  --vp-c-tip-2: #7fbde6;
+  --vp-c-tip-soft: rgba(159, 208, 240, 0.12);
+  --vp-c-warning-1: var(--gta-amber);
+  --vp-c-warning-2: var(--gta-orange);
+  --vp-c-warning-soft: rgba(255, 174, 0, 0.14);
+  --vp-c-danger-1: #ff6b5c;
+  --vp-c-danger-2: var(--gta-red);
+  --vp-c-danger-soft: rgba(224, 36, 27, 0.16);
+
+  --vp-button-alt-bg: rgba(23, 48, 90, 0.9);
+  --vp-button-alt-hover-bg: rgba(47, 98, 160, 0.9);
+  --vp-button-alt-text: #e9f2fb;
+  --vp-button-alt-hover-text: #fff;
+
+  --vp-home-hero-image-background-image: radial-gradient(circle at 50% 40%, rgba(47, 98, 160, 0.75), rgba(23, 48, 90, 0.5) 45%, rgba(255, 122, 0, 0.18) 75%);
+}
+
+/* The flame as a thin bar under the navigation. */
+.VPNav::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 3px;
+  background: var(--gta-flame);
+  pointer-events: none;
+}
+
+.VPNavBarTitle .title {
+  letter-spacing: 0.06em;
+  font-weight: 800;
+}
+
+/* The hero name as the cover logo: yellow-to-orange letters, a heavy black outline and a red cast shadow. */
+.VPHero .name.clip {
+  -webkit-text-stroke: 2px var(--gta-outline);
+  paint-order: stroke fill;
+  filter: drop-shadow(4px 4px 0 var(--gta-red));
+}
+/* The stars that flank the logo. */
+.VPHero .name::after {
+  content: " \2605\2605\2605";
+  color: var(--gta-star);
+  -webkit-text-fill-color: var(--gta-star);
+  font-size: 0.42em;
+  vertical-align: middle;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 2px var(--gta-outline), 1px 1px 0 var(--gta-outline), -1px -1px 0 var(--gta-outline);
+}
+.VPHero .text {
+  color: var(--vp-c-text-1);
+}
+
+.VPButton {
+  border-radius: 4px !important;
+  font-weight: 800 !important;
+}
+.VPButton.brand {
+  background: var(--gta-logo-gradient) !important;
+  border: 2px solid var(--gta-outline) !important;
+  box-shadow: 3px 3px 0 var(--gta-red);
+}
+.VPButton.alt {
+  border: 1px solid var(--vp-c-divider) !important;
+}
+
+/* Feature cards: glass panels with the logo's yellow edge. */
+.VPFeature {
+  border: 1px solid var(--vp-c-divider) !important;
+  border-left: 4px solid var(--gta-yellow) !important;
+  background: linear-gradient(160deg, #ffffff, var(--vp-c-bg-soft)) !important;
+}
+.dark .VPFeature {
+  background: linear-gradient(160deg, rgba(47, 98, 160, 0.35), rgba(8, 19, 42, 0.95)) !important;
+  border-color: rgba(159, 208, 240, 0.18) !important;
+  border-left-color: var(--gta-yellow) !important;
+}
+.dark .VPFeature .title {
+  color: var(--gta-yellow);
+}
+
+.VPHero .image-src {
+  border-radius: 6px;
+  max-width: 340px !important;
+  box-shadow: 0 0 0 2px var(--gta-outline), 5px 5px 0 var(--gta-orange), 0 18px 40px rgba(10, 23, 48, 0.35);
+}
+@media (min-width: 960px) {
+  .VPHero .image-src { max-width: 460px !important; }
+}
+
+.dark .vp-doc h1 {
+  color: var(--gta-yellow);
+}
+.vp-doc h2 {
+  border-top-color: var(--vp-c-divider);
+}
+
+.vp-doc table th {
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc img {
+  border-radius: 6px;
+}
+
+.vp-doc a {
+  text-underline-offset: 3px;
+}
+
+/* gasm's official "Built for gasm" badge (https://gasm.emdzej.pl/dev/badge): the variant that matches the theme. */
+.gasm-badge-dark { display: none; }
+.dark .gasm-badge-light { display: none; }
+.dark .gasm-badge-dark { display: inline; }
+
+/* Screenshot grids (home, guide). */
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; border-radius: 6px; box-shadow: 0 0 0 1px var(--vp-c-divider); }
+.shots figcaption { font-size: 0.85em; color: var(--vp-c-text-2); margin-top: 4px; }
+
+/* Keyboard keys in the controls tables: the cab's yellow. */
+.vp-doc kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 6px;
+  border: 1px solid #b38a00;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: #fff6cc;
+  color: var(--gta-outline);
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.85em;
+  line-height: 1.6;
+  text-align: center;
+}
+.dark .vp-doc kbd { border-color: #8a6a00; background: #2a2410; color: #ffe58a; }

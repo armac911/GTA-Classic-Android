@@ -1,0 +1,51 @@
+# Original game data and anything derived from it (copyrighted: never commit)
+/game/
+/installer/
+/gta.exe
+/re/
+/out/
+*.cab
+*.hdr
+*.iso
+*.cue
+
+# Build output
+/build/
+/build*/
+/dist/
+/android/build/
+*.apk
+*.keystore
+*.jks
+*.exe
+PLAYER_A.DAT
+QUICK07.DAT
+
+# Docs site
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/public/play/*.wasm
+docs/public/play/vendor/
+
+# Downloaded toolchains and runners (tools/fetch-gasm-sdk.sh, tools/fetch-gasm-runner.sh)
+/.deps/
+
+# Python
+tools/.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+/directors/
+
+# Docs site (generated; docs/scripts/vendor-web.sh, docs/scripts/copy-wasm.sh)
+docs/node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/public/play/vendor/
+docs/public/play/*.wasm
