@@ -2,7 +2,11 @@
 
 An unofficial native ARM64 Android port of the original **Grand Theft Auto (1997)**, developed by [AndroGaming.com](https://androgaming.com/) using [OpenGTA](https://github.com/emdzej/opengta).
 
-**Current version: 0.7.1 (private testing, pre-1.0).** The project runs the C engine directly on Android; it does not use DOSBox or a Windows emulator. No original game data is distributed.
+**Current version: 0.7.1 (pre-release, pre-1.0).** The project runs the C engine directly on Android; it does not use DOSBox or a Windows emulator. No original game data is distributed.
+
+### A note on controls
+
+GTA was originally designed in 1997, and its controls are understandably dated by today's standards. We've done our best to make walking and driving feel more natural on modern touchscreens and gamepads while preserving the original game's physics. There is still room for improvement, especially when driving. If you have suggestions, please open an [issue](https://github.com/armac911/GTA-Classic-Android/issues) or, if you'd like to contribute a fix, submit a [pull request](https://github.com/armac911/GTA-Classic-Android/pulls). Feedback and contributions are very welcome.
 
 ## Features
 
