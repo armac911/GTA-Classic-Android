@@ -14,8 +14,19 @@ static SndCar cars[CAR_MAX];
 static SndTrain trains[TRAIN_MAX];
 static SndWorld world;
 
+/* Player_GetViewTargetPos 0x462d50 supplies the audio listener. */
+static void local_listener(void *user, int32_t *x, int32_t *y, int32_t *z)
+{
+    (void)user;
+    CameraTarget t = player_view_target(g_player_local);
+    *x = t.x;
+    *y = t.y;
+    *z = t.z;
+}
+
 void snd_world_update(void)
 {
+    Snd_SetHost(&(SndHost){ .listener = local_listener });
     for (int i = 0; i < CAR_MAX; i++) car_fill_snd(i, &cars[i]);
     const Player *p = &g_players[g_player_local];
     world.ncars = CAR_MAX;
